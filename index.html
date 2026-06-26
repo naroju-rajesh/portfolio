@@ -1,0 +1,543 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Rajesh Portfolio</title>
+    <meta
+      name="description"
+      content="Personal portfolio of Rajesh Naroju, a detail-oriented Java Developer specializing in building scalable backend systems, database management, and Web3/Ethereum integrations."
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- Background Glow Atmosphere -->
+    <div class="horizon-bg-bloom"></div>
+
+    <!-- Navigation Header -->
+    <header class="container">
+      <nav class="nav-header">
+        <a href="#" class="nav-logo" id="navLogo">
+          <div class="nav-logo-mark"></div>
+          <span class="nav-logo-text">RAJESH NAROJU</span>
+        </a>
+        <ul class="nav-links" id="navLinks">
+          <li class="nav-link"><a href="#about">About me</a></li>
+          <li class="nav-link"><a href="#skills">Skills</a></li>
+          <li class="nav-link"><a href="#projects">Projects</a></li>
+          <li class="nav-link"><a href="#education">Education</a></li>
+          <li class="nav-link"><a href="#contact">Contact</a></li>
+        </ul>
+        <a href="#contact" class="btn-primary">Contact Me</a>
+        <button
+          class="hamburger"
+          id="hamburgerMenu"
+          aria-label="Toggle Navigation"
+        >
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="container section hero-section">
+      <div class="hero-header-flex">
+        <div class="profile-image-container">
+          <!-- Reference to the user's provided profile photo -->
+          <img src="profile.jpg" alt="Rajesh Naroju" class="profile-image" />
+        </div>
+        <h1 class="text-display hero-headline">
+          RAJESH NAROJU <span class="text-cyan">JAVA DEVELOPER</span>
+        </h1>
+      </div>
+      <p class="text-body-lg hero-description text-muted">
+        Motivated Computer Science graduate & developer specializing in robust
+        object-oriented programming, scalable backend databases, and Web3
+        decentralized applications. <span class="terminal-cursor">_</span>
+      </p>
+      <div class="btn-group" style="margin-bottom: var(--spacing-60)">
+        <a href="#projects" class="btn-primary">Explore Projects</a>
+      </div>
+
+      <!-- Integrated About Me Panel -->
+      <div
+        class="about-panel"
+        id="about"
+        style="text-align: left; width: 100%; display: block"
+      >
+        <div class="about-info-block">
+          <h2 class="text-heading-sm">ABOUT ME</h2>
+          <p
+            class="text-body text-muted"
+            style="margin-bottom: var(--spacing-16)"
+          >
+            My journey in software engineering is fueled by a deep passion for
+            the Java ecosystem. I am driven by the art of clean code, structured
+            object-oriented paradigms, and the challenge of building systems
+            that scale seamlessly under heavy workloads. For me, being a Java
+            Developer is not just a role; it is a discipline of engineering
+            robust backend logic, designing thread-safe architectures, and
+            solving intricate algorithm puzzles.
+          </p>
+          <p class="text-body text-muted">
+            I am highly motivated to adapt swiftly to new technologies, design
+            scalable microservice architectures, and integrate secure relational
+            databases, Spring-based microservices, or decentralized smart
+            contract adaptors into live production environments.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Technical Skills Section -->
+    <section class="container section reveal" id="skills">
+      <h2 class="text-heading-sm" style="margin-bottom: var(--spacing-40)">
+        TECHNICAL SKILLS
+      </h2>
+      <div class="skills-grid">
+        <!-- Skill Card 1: Languages -->
+        <div class="skill-card">
+          <div class="skill-icon-title">
+            <svg
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <polyline points="16 18 22 12 16 6"></polyline>
+              <polyline points="8 6 2 12 8 18"></polyline>
+            </svg>
+            <h3 class="text-subheading">Languages</h3>
+          </div>
+          <p class="text-body-sm text-muted">
+            Strong foundation in object-oriented logic, data structures, and
+            core programming semantics.
+          </p>
+          <div class="skill-tags">
+            <span class="skill-tag">Java</span>
+            <span class="skill-tag">OOPs</span>
+            <span class="skill-tag">Data Structures</span>
+          </div>
+        </div>
+
+        <!-- Skill Card 2: Frameworks & Backend -->
+        <div class="skill-card">
+          <div class="skill-icon-title">
+            <svg
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <path
+                d="M22 19a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h5l2 3h9a2 2 0 0 1 2 2z"
+              ></path>
+            </svg>
+            <h3 class="text-subheading">Frameworks</h3>
+          </div>
+          <p class="text-body-sm text-muted">
+            Building robust web APIs, request routing pipelines, and backend
+            logic runtimes.
+          </p>
+          <div class="skill-tags">
+            <span class="skill-tag">Spring Boot</span>
+            <span class="skill-tag">Node.js</span>
+            <span class="skill-tag">Express.js</span>
+          </div>
+        </div>
+
+        <!-- Skill Card 3: Web Development -->
+        <div class="skill-card">
+          <div class="skill-icon-title">
+            <svg
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <rect x="2" y="3" width="20" height="14" rx="2" ry="2"></rect>
+              <line x1="8" y1="21" x2="16" y2="21"></line>
+              <line x1="12" y1="17" x2="12" y2="21"></line>
+            </svg>
+            <h3 class="text-subheading">Frontend Technology</h3>
+          </div>
+          <p class="text-body-sm text-muted">
+            Building responsive user interfaces, style sheets, and interactive
+            web flows.
+          </p>
+          <div class="skill-tags">
+            <span class="skill-tag">HTML5</span>
+            <span class="skill-tag">CSS3</span>
+            <span class="skill-tag">JavaScript</span>
+          </div>
+        </div>
+
+        <!-- Skill Card 4: Database & Systems -->
+        <div class="skill-card">
+          <div class="skill-icon-title">
+            <svg
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <ellipse cx="12" cy="5" rx="9" ry="3"></ellipse>
+              <path d="M3 5V19A9 3 0 0 0 21 19V5"></path>
+              <path d="M3 12A9 3 0 0 0 21 12"></path>
+            </svg>
+            <h3 class="text-subheading">Databases</h3>
+          </div>
+          <p class="text-body-sm text-muted">
+            Structuring tables, optimizing queries, and managing relational
+            databases.
+          </p>
+          <div class="skill-tags">
+            <span class="skill-tag">SQL</span>
+            <span class="skill-tag">MySQL</span>
+            <span class="skill-tag">Relational DB</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects Section (Yield Cards) -->
+    <section class="container section reveal" id="projects">
+      <div style="text-align: center; margin-bottom: var(--spacing-40)">
+        <h2 class="text-heading-sm" style="margin-bottom: var(--spacing-16)">
+          PROJECTS
+        </h2>
+        <p class="text-body text-muted">
+          Core project representing system design and code outputs.
+        </p>
+      </div>
+
+      <!-- Projects Grid -->
+      <div
+        class="cards-grid"
+        id="projectsGrid"
+        style="display: flex; justify-content: center"
+      >
+        <!-- Project: E-Commerce Website -->
+        <div
+          class="yield-card"
+          data-category="web java"
+          style="max-width: 480px; width: 100%"
+        >
+          <div class="card-header">
+            <div class="protocol-info">
+              <div class="protocol-icon-wrapper">
+                <!-- Shopping Cart Icon -->
+                <svg
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <circle cx="9" cy="21" r="1"></circle>
+                  <circle cx="20" cy="21" r="1"></circle>
+                  <path
+                    d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"
+                  ></path>
+                </svg>
+              </div>
+              <div>
+                <h3 class="protocol-name">E-Commerce Protocol</h3>
+                <span class="protocol-category"
+                  >Full Stack Design (Internship Studio)</span
+                >
+              </div>
+            </div>
+          </div>
+          <div class="card-body">
+            <span class="apy-label">CLIENT RESPONSE TIME</span>
+            <div class="apy-value">
+              Up to 10k+
+              <span class="apy-trend">TRAFFIC</span>
+            </div>
+            <p
+              class="text-body-sm text-muted"
+              style="margin-top: var(--spacing-12)"
+            >
+              Complete user purchasing interface and secure catalog system.
+              Leverages HTML, CSS, JavaScript, and Java for request routing.
+            </p>
+          </div>
+          <div class="card-footer">
+            <span class="tvl-pill">TVL: Production Mock</span>
+            <span class="chain-badge">WEB</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Education, Stats, and Certifications -->
+    <section class="container section reveal" id="education">
+      <h2
+        class="text-heading-sm"
+        style="text-align: center; margin-bottom: var(--spacing-40)"
+      >
+        EDUCATION
+      </h2>
+
+      <!-- Stat Blocks (No wrappers, just oversized numbers) -->
+      <div class="stats-grid">
+        <div class="stat-block">
+          <div class="stat-number">7.9</div>
+          <div class="stat-label">B.Tech CGPA</div>
+        </div>
+        <div class="stat-block">
+          <div class="stat-number">8.7</div>
+          <div class="stat-label">Intermediate GPA</div>
+        </div>
+        <div class="stat-block">
+          <div class="stat-number">9.0</div>
+          <div class="stat-label">Matriculation GPA</div>
+        </div>
+        <div class="stat-block">
+          <div class="stat-number">2027</div>
+          <div class="stat-label">Graduation Year</div>
+        </div>
+      </div>
+
+      <!-- Partner Section Columns (3-Column Layout) -->
+      <div class="partner-columns">
+        <!-- B.Tech Institute Details -->
+        <div class="partner-column">
+          <div class="partner-column-icon">
+            <!-- Award Icon -->
+            <svg
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <circle cx="12" cy="8" r="7"></circle>
+              <polyline
+                points="8.21 13.89 7 23 12 20 17 23 15.79 13.88"
+              ></polyline>
+            </svg>
+          </div>
+          <h3 class="text-subheading">B.Tech Degree</h3>
+          <p class="text-body-sm text-muted">
+            Dr. Samuel George Institute of Engineering and Technology,
+            Markapuram (2023 - 2027). Focusing on advanced software paradigms,
+            database systems, and algorithms.
+          </p>
+          <div class="btn-group" style="margin-top: auto">
+            <span
+              class="btn-primary"
+              style="cursor: default; pointer-events: none; opacity: 0.85"
+              >View School</span
+            >
+          </div>
+        </div>
+
+        <!-- Certifications -->
+        <div class="partner-column">
+          <div class="partner-column-icon">
+            <!-- Shield Icon -->
+            <svg
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+            </svg>
+          </div>
+          <h3 class="text-subheading">Certificates</h3>
+          <p class="text-body-sm text-muted">
+            Certified Campus Ambassador, showcasing leadership and organization,
+            alongside completed AWS Solutions Architecture Job Simulations.
+          </p>
+          <div class="btn-group" style="margin-top: auto">
+            <span
+              class="btn-primary"
+              style="cursor: default; pointer-events: none; opacity: 0.85"
+              >Request PDF</span
+            >
+          </div>
+        </div>
+
+        <!-- Core Qualities -->
+        <div class="partner-column">
+          <div class="partner-column-icon">
+            <!-- Compass Icon -->
+            <svg
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <circle cx="12" cy="12" r="10"></circle>
+              <polygon
+                points="16.24 7.76 14.12 14.12 7.76 16.24 9.88 9.88 16.24 7.76"
+              ></polygon>
+            </svg>
+          </div>
+          <h3 class="text-subheading">Methodology</h3>
+          <p class="text-body-sm text-muted">
+            Highly proficient in object-oriented programming, data structures,
+            and Agile team frameworks. Focuses on writing scalable, clean code.
+          </p>
+          <div class="btn-group" style="margin-top: auto">
+            <span
+              class="btn-primary"
+              style="cursor: default; pointer-events: none; opacity: 0.85"
+              >Read Bio</span
+            >
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Info Section -->
+    <section class="container section reveal" id="contact-info">
+      <h2
+        class="text-heading-sm"
+        style="text-align: center; margin-bottom: var(--spacing-40)"
+      >
+        CONTACT INFO
+      </h2>
+      <div class="contact-info-panel">
+        <div class="about-detail-item">
+          <span class="about-detail-label">Location</span>
+          <span class="about-detail-val">Andhra Pradesh, India</span>
+        </div>
+        <div class="about-detail-item">
+          <span class="about-detail-label">Email</span>
+          <span class="about-detail-val">
+            <a
+              href="mailto:narojirajesh4@gmail.com"
+              class="text-cyan"
+              style="
+                text-decoration: none;
+                font-weight: 500;
+                border-bottom: 1px solid var(--color-spectral-cyan);
+              "
+              >narojirajesh4@gmail.com</a
+            >
+          </span>
+        </div>
+        <div class="about-detail-item">
+          <span class="about-detail-label">Phone</span>
+          <span class="about-detail-val">
+            <a
+              href="tel:+916281887016"
+              class="text-cyan"
+              style="text-decoration: none"
+              >+91 6281887016</a
+            >
+          </span>
+        </div>
+        <div class="about-detail-item">
+          <span class="about-detail-label">LinkedIn</span>
+          <span class="about-detail-val">
+            <a
+              href="https://linkedin.com/in/naroju-rajesh-67975a320"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="text-cyan"
+              style="text-decoration: none"
+              >naroju-rajesh</a
+            >
+          </span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Form Section -->
+    <section class="container section reveal" id="contact">
+      <div class="contact-container">
+        <div style="text-align: center; margin-bottom: var(--spacing-28)">
+          <h2 class="text-heading-sm">CONTACT ME</h2>
+          <p
+            class="text-body-sm text-muted"
+            style="margin-top: var(--spacing-8)"
+          >
+            Open a connection channel. Send a message to get in touch.
+          </p>
+        </div>
+
+        <!-- Form mimicking a transaction vault -->
+        <form class="contact-form" id="contactForm">
+          <div class="form-group">
+            <label for="userName">YOUR NAME</label>
+            <input
+              type="text"
+              id="userName"
+              class="form-control"
+              placeholder="e.g., Jane Doe"
+              required
+            />
+          </div>
+          <div class="form-group">
+            <label for="userEmail">YOUR EMAIL</label>
+            <input
+              type="email"
+              id="userEmail"
+              class="form-control"
+              placeholder="e.g., jane@example.com"
+              required
+            />
+          </div>
+          <div class="form-group">
+            <label for="userMessage">MESSAGE</label>
+            <textarea
+              id="userMessage"
+              class="form-control"
+              placeholder="Describe the project scope or opportunity..."
+              required
+            ></textarea>
+          </div>
+          <button
+            type="submit"
+            class="btn-primary"
+            style="align-self: center; margin-top: var(--spacing-12)"
+          >
+            SEND MESSAGE
+          </button>
+        </form>
+      </div>
+    </section>
+
+    <!-- Footer / Trust Strip -->
+    <footer class="site-footer">
+      <div class="container footer-content">
+        <p class="text-body-sm text-muted">
+          © 2026 Rajesh Naroju. Deployed under Idle Finance design discipline.
+        </p>
+        <div class="footer-socials">
+          <a href="mailto:narojirajesh4@gmail.com">narojirajesh4@gmail.com</a>
+          <a href="tel:+916281887016">+91 6281887016</a>
+          <a
+            href="https://linkedin.com/in/naroju-rajesh-67975a320"
+            target="_blank"
+            rel="noopener noreferrer"
+            >LinkedIn</a
+          >
+        </div>
+      </div>
+    </footer>
+
+    <script src="app.js"></script>
+  </body>
+</html>
